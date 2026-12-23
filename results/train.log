@@ -1,0 +1,13 @@
+train 55000  val 5000  test 10000
+parameters: 206,922
+epoch  1  loss 0.1526  acc 0.9531  val_loss 0.0683  val_acc 0.9800  (36.5s)
+epoch  2  loss 0.0505  acc 0.9842  val_loss 0.0627  val_acc 0.9818  (32.8s)
+epoch  3  loss 0.0366  acc 0.9880  val_loss 0.0527  val_acc 0.9848  (32.4s)
+epoch  4  loss 0.0268  acc 0.9913  val_loss 0.0539  val_acc 0.9840  (32.1s)
+epoch  5  loss 0.0195  acc 0.9941  val_loss 0.0533  val_acc 0.9856  (33.2s)
+epoch  6  loss 0.0170  acc 0.9946  val_loss 0.0498  val_acc 0.9872  (32.3s)
+epoch  7  loss 0.0118  acc 0.9961  val_loss 0.0586  val_acc 0.9872  (29.9s)
+epoch  8  loss 0.0122  acc 0.9959  val_loss 0.0671  val_acc 0.9830  (31.1s)
+epoch  9  loss 0.0098  acc 0.9970  val_loss 0.0590  val_acc 0.9868  (32.4s)
+epoch 10  loss 0.0076  acc 0.9976  val_loss 0.0718  val_acc 0.9846  (30.2s)
+TEST accuracy 0.9881  loss 0.0411  (10,000 images in 3.16s)
